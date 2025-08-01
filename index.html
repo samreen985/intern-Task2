@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Banker<span class="red-dot"></span></div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <button class="nav-close-btn" id="navCloseBtn" aria-label="Close menu">×</button>
+            <li><a href="#hero" class="nav-link">Home</a></li>
+            <li class="dropdown">
+                <a href="#aboutus" class="nav-link">About Us <span class="dropdown-arrow">&#9662;</span></a>
+                <ul class="dropdown-menu">
+                    <li><a href="#team" class="nav-link">Team</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li class="dropdown-submenu">
+                        <a href="#morelinks" class="nav-link">More Links <span class="submenu-arrow">&#8250;</span></a>
+                        <ul class="submenu">
+                            <li><a href="#menuone" class="nav-link">Menu One</a></li>
+                            <li><a href="#menutwo" class="nav-link">Menu Two</a></li>
+                            <li><a href="#menuthree" class="nav-link">Menu Three</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li><a href="#blog" class="nav-link">Blog</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li class="social-link"><a href="#"><i class="fab fa-twitter"></i></a></li>
+            <li class="social-link"><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+            <li class="social-link"><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+        </ul>
+    </nav>
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-slide active">
+                <h1>BANKING SOLUTIONS</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Provident cupiditate suscipit, magnam libero velit esse sapiente officia inventore!</p>
+            </div>
+            <div class="hero-slide">
+                <h1>SAVINGS ACCOUNTS</h1>
+                <p>Open your savings account today and enjoy secure, high-interest returns with 24/7 online access and support.</p>
+            </div>
+            <div class="hero-slide">
+                <h1>BUSINESS LOANS</h1>
+                <p>Empower your business with our flexible loan options, fast approval, and expert financial guidance every step of the way.</p>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+            <a href="#about" class="scroll-indicator-btn" id="scrollIndicatorBtn" aria-label="Scroll to next section">
+                <span class="scroll-indicator-circle"><span class="scroll-indicator-line"></span></span>
+            </a>
+        </div>
+    </section>
+    <section id="features" class="features-section">
+        <div class="features-container">
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <img src="https://img.icons8.com/ios-filled/64/8e5c2c/wallet--v1.png" alt="Money Savings" />
+                </div>
+                <h3>Money Savings</h3>
+                <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <img src="https://img.icons8.com/ios-filled/64/4a90e2/shopping-cart-loaded.png" alt="Online Shoppings" />
+                </div>
+                <h3>Online Shoppings</h3>
+                <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <img src="https://img.icons8.com/ios-filled/64/e2b04a/bank-cards.png" alt="Credit / Debit Cards" />
+                </div>
+                <h3>Credit / Debit Cards</h3>
+                <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+            </div>
+        </div>
+    </section>
+    <section class="amortization-section" id="amortization">
+        <div class="amortization-container">
+            <div class="amortization-image">
+                <img src="https://images.pexels.com/photos/3775532/pexels-photo-3775532.jpeg?auto=compress&w=500&h=400&fit=crop" alt="Man with Calculator" />
+            </div>
+            <div class="amortization-content">
+                <div class="amortization-content-circle-bg"></div>
+                <h2>Amortization Computation</h2>
+                <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+                <ul class="amortization-list">
+                    <li><span class="checkmark">&#10003;</span> Officia quaerat eaque neque</li>
+                    <li><span class="checkmark">&#10003;</span> Lorem ipsum dolor sit amet</li>
+                    <li><span class="checkmark">&#10003;</span> Consectetur adipisicing elit</li>
+                </ul>
+                <form class="amortization-form" onsubmit="return false;">
+                    <input type="email" placeholder="Enter your email" required />
+                    <button type="submit">Submit Email</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section id="aboutus" class="aboutus-section">
+        <h2 class="aboutus-title">About Us</h2>
+        <p class="aboutus-subtitle">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus minima neque tempora reiciendis.</p>
+        <div class="aboutus-container">
+            <div class="aboutus-image">
+                <div class="aboutus-circle-bg"></div>
+                <img src="https://images.pexels.com/photos/1138903/pexels-photo-1138903.jpeg?auto=compress&w=500&h=400&fit=crop" alt="About Us" />
+            </div>
+            <div class="aboutus-content">
+                <h3>We Solve Your Financial Problem</h3>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+                <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+            </div>
+        </div>
+    </section>
+    <section class="team-section" id="team">
+        <h2 class="team-title">Meet Team</h2>
+        <p class="team-subtitle">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+        <div class="team-container">
+            <div class="team-member">
+                <div class="team-photo"><img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Kaiara Spencer" /></div>
+                <div class="team-info">
+                    <h3>Kaiara Spencer</h3>
+                    <span class="team-role">FINANCE MANAGER</span>
+                </div>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-photo"><img src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Dave Simpson" /></div>
+                <div class="team-info">
+                    <h3>Dave Simpson</h3>
+                    <span class="team-role">MARKETING MANAGER</span>
+                </div>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-photo"><img src="https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Ben Thompson" /></div>
+                <div class="team-info">
+                    <h3>Ben Thompson</h3>
+                    <span class="team-role">ACCOUNTANT</span>
+                </div>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-photo"><img src="https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg?auto=compress&w=400&h=400&fit=crop" alt="John Doe" /></div>
+                <div class="team-info">
+                    <h3>John Doe</h3>
+                    <span class="team-role">BRANCH MANAGER</span>
+                </div>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="team-container">
+            <div class="team-member">
+                <div class="team-photo"><img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Kyla Stewart" /></div>
+                <div class="team-info">
+                    <h3>Kyla Stewart</h3>
+                    <span class="team-role">ACCOUNTANT</span>
+                </div>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-photo"><img src="https://images.pexels.com/photos/1707828/pexels-photo-1707828.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Chris Stewart" /></div>
+                <div class="team-info">
+                    <h3>Chris Stewart</h3>
+                    <span class="team-role">BANK TELLER</span>
+                </div>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-photo"><img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Anna Smith" /></div>
+                <div class="team-info">
+                    <h3>Anna Smith</h3>
+                    <span class="team-role">BANK TELLER</span>
+                </div>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="team-member">
+                <div class="team-photo"><img src="https://images.pexels.com/photos/1181696/pexels-photo-1181696.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Sara Lee" /></div>
+                <div class="team-info">
+                    <h3>Sara Lee</h3>
+                    <span class="team-role">CUSTOMER SERVICE</span>
+                </div>
+                <div class="team-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="gallery-section" id="gallery">
+        <h2 class="gallery-title">Gallery</h2>
+        <div class="gallery-filters">
+            <button class="gallery-filter active">ALL</button>
+            <button class="gallery-filter">EVENTS</button>
+            <button class="gallery-filter">PARTY</button>
+            <button class="gallery-filter">HOLIDAYS</button>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Gallery 1"><div class="gallery-overlay"><i class="fas fa-search"></i></div></div>
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Gallery 2"><div class="gallery-overlay"><i class="fas fa-search"></i></div></div>
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Gallery 3"><div class="gallery-overlay"><i class="fas fa-search"></i></div></div>
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Gallery 4"><div class="gallery-overlay"><i class="fas fa-search"></i></div></div>
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Gallery 5"><div class="gallery-overlay"><i class="fas fa-search"></i></div></div>
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/1707828/pexels-photo-1707828.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Gallery 6"><div class="gallery-overlay"><i class="fas fa-search"></i></div></div>
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Gallery 7"><div class="gallery-overlay"><i class="fas fa-search"></i></div></div>
+            <div class="gallery-item"><img src="https://images.pexels.com/photos/1181696/pexels-photo-1181696.jpeg?auto=compress&w=400&h=400&fit=crop" alt="Gallery 8"><div class="gallery-overlay"><i class="fas fa-search"></i></div></div>
+        </div>
+    </section>
+    <section class="howitworks-section">
+        <h2 class="howitworks-title">How It Works</h2>
+        <p class="howitworks-subtitle">A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+        <div class="howitworks-slider">
+            <div class="howitworks-slide active">
+                <div class="howitworks-img"><img src="https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg?auto=compress&w=600&h=400&fit=crop" alt="Online Applications"></div>
+                <div class="howitworks-arrows-inline">
+                    <button class="howitworks-arrow howitworks-arrow-left"><i class="fas fa-arrow-left"></i></button>
+                    <button class="howitworks-arrow howitworks-arrow-right"><i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="howitworks-content">
+                    <h3>01. Online Applications</h3>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    <a href="#" class="howitworks-btn">Learn More</a>
+                </div>
+            </div>
+            <div class="howitworks-slide">
+                <div class="howitworks-img"><img src="https://images.pexels.com/photos/210990/pexels-photo-210990.jpeg?auto=compress&w=600&h=400&fit=crop" alt="Get an approval"></div>
+                <div class="howitworks-arrows-inline">
+                    <button class="howitworks-arrow howitworks-arrow-left"><i class="fas fa-arrow-left"></i></button>
+                    <button class="howitworks-arrow howitworks-arrow-right"><i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="howitworks-content">
+                    <h3>02. Get an approval</h3>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    <a href="#" class="howitworks-btn">Learn More</a>
+                </div>
+            </div>
+            <div class="howitworks-slide">
+                <div class="howitworks-img"><img src="https://images.pexels.com/photos/919436/pexels-photo-919436.jpeg?auto=compress&w=600&h=400&fit=crop" alt="Card delivery"></div>
+                <div class="howitworks-arrows-inline">
+                    <button class="howitworks-arrow howitworks-arrow-left"><i class="fas fa-arrow-left"></i></button>
+                    <button class="howitworks-arrow howitworks-arrow-right"><i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="howitworks-content">
+                    <h3>03. Card delivery</h3>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                    <a href="#" class="howitworks-btn">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="services-section" id="services">
+      <h2 class="services-title">Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <img src="https://img.icons8.com/color/96/000000/wallet.png" alt="Business Consulting">
+          <h3>Business Consulting</h3>
+          <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+          <a href="#" class="service-link">Learn More</a>
+        </div>
+        <div class="service-card">
+          <img src="https://img.icons8.com/color/96/000000/bank-cards.png" alt="Credit Card">
+          <h3>Credit Card</h3>
+          <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+          <a href="#" class="service-link">Learn More</a>
+        </div>
+        <div class="service-card">
+          <img src="https://img.icons8.com/color/96/000000/money-bag.png" alt="Income Monitoring">
+          <h3>Income Monitoring</h3>
+          <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+          <a href="#" class="service-link">Learn More</a>
+        </div>
+        <div class="service-card">
+          <img src="https://img.icons8.com/color/96/000000/money.png" alt="Insurance Consulting">
+          <h3>Insurance Consulting</h3>
+          <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+          <a href="#" class="service-link">Learn More</a>
+        </div>
+        <div class="service-card">
+          <img src="https://img.icons8.com/color/96/000000/shopping-cart.png" alt="Financial Investment">
+          <h3>Financial Investment</h3>
+          <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+          <a href="#" class="service-link">Learn More</a>
+        </div>
+        <div class="service-card">
+          <img src="https://img.icons8.com/color/96/000000/megaphone.png" alt="Financial Management">
+          <h3>Financial Management</h3>
+          <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+          <a href="#" class="service-link">Learn More</a>
+        </div>
+      </div>
+    </section>
+    <section class="testimonials-section" id="testimonials">
+      <h2 class="testimonials-title">Happy Customers</h2>
+      <div class="testimonials-slider">
+        <div class="testimonial-slide active">
+          <p class="testimonial-text">“Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.”</p>
+          <div class="testimonial-user">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Smith">
+            <span>John Smith</span>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <p class="testimonial-text">“A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.”</p>
+          <div class="testimonial-user">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Christine Aguilar">
+            <span>Christine Aguilar</span>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <p class="testimonial-text">“Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic life One day however a small line of blind text by the name of Lorem Ipsum decided to leave for the far World of Grammar.”</p>
+          <div class="testimonial-user">
+            <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Robert Spears">
+            <span>Robert Spears</span>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <p class="testimonial-text">“The Big Oxmox advised her not to do so, because there were thousands of bad Commas, wild Question Marks and devious Semikoli, but the Little Blind Text didn’t listen. She packed her seven versalia, put her initial into the belt and made herself on the way.”</p>
+          <div class="testimonial-user">
+            <img src="https://randomuser.me/api/portraits/men/43.jpg" alt="Bruce Rogers">
+            <span>Bruce Rogers</span>
+          </div>
+        </div>
+        <div class="testimonial-dots">
+          <span class="testimonial-dot active" data-slide="0"></span>
+          <span class="testimonial-dot" data-slide="1"></span>
+          <span class="testimonial-dot" data-slide="2"></span>
+          <span class="testimonial-dot" data-slide="3"></span>
+        </div>
+      </div>
+    </section>
+    <section class="pricing-section" id="pricing">
+      <h2 class="pricing-title">Pricing</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Basic</h3>
+          <div class="pricing-price"><span class="pricing-amount">$47</span> <span class="pricing-duration">/ year</span></div>
+          <ul class="pricing-features">
+            <li><span class="checkmark">&#10003;</span> Officia quaerat eaque neque</li>
+            <li><span class="checkmark">&#10003;</span> Possimus aut consequuntur incidunt</li>
+            <li class="unavailable"><span class="checkmark">&#10003;</span> Lorem ipsum dolor sit amet</li>
+            <li class="unavailable"><span class="checkmark">&#10003;</span> Consectetur adipisicing elit</li>
+            <li class="unavailable"><span class="checkmark">&#10003;</span> Dolorum esse odio quas architecto sint</li>
+          </ul>
+          <button class="pricing-btn">Buy Now</button>
+        </div>
+        <div class="pricing-card">
+          <h3>Premium</h3>
+          <div class="pricing-price"><span class="pricing-amount">$200</span> <span class="pricing-duration">/ year</span></div>
+          <ul class="pricing-features">
+            <li><span class="checkmark">&#10003;</span> Officia quaerat eaque neque</li>
+            <li><span class="checkmark">&#10003;</span> Possimus aut consequuntur incidunt</li>
+            <li><span class="checkmark">&#10003;</span> Lorem ipsum dolor sit amet</li>
+            <li><span class="checkmark">&#10003;</span> Consectetur adipisicing elit</li>
+            <li class="unavailable"><span class="checkmark">&#10003;</span> Dolorum esse odio quas architecto sint</li>
+          </ul>
+          <button class="pricing-btn pricing-btn-orange">Buy Now</button>
+        </div>
+        <div class="pricing-card">
+          <h3>Professional</h3>
+          <div class="pricing-price"><span class="pricing-amount">$750</span> <span class="pricing-duration">/ year</span></div>
+          <ul class="pricing-features">
+            <li><span class="checkmark">&#10003;</span> Officia quaerat eaque neque</li>
+            <li><span class="checkmark">&#10003;</span> Possimus aut consequuntur incidunt</li>
+            <li><span class="checkmark">&#10003;</span> Lorem ipsum dolor sit amet</li>
+            <li><span class="checkmark">&#10003;</span> Consectetur adipisicing elit</li>
+            <li><span class="checkmark">&#10003;</span> Dolorum esse odio quas architecto sint</li>
+          </ul>
+          <button class="pricing-btn">Buy Now</button>
+        </div>
+      </div>
+    </section>
+    <section class="faq-section" id="faq">
+      <h2 style="text-align:center; color: #ff9000; font-size: 2.5rem; margin-top: 60px; margin-bottom: 40px; font-weight: bold;">Frequently Ask Questions</h2>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 60px 40px; max-width: 1200px; margin: 0 auto 60px auto;">
+        <div style="flex: 1 1 400px; min-width: 340px; max-width: 500px;">
+          <h3 style="font-size: 2rem; font-weight: 500; margin-bottom: 10px;">Can I accept both Paypal and Stripe?</h3>
+          <p style="color: #888; font-size: 1.1rem;">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+        </div>
+        <div style="flex: 1 1 400px; min-width: 340px; max-width: 500px;">
+          <h3 style="font-size: 2rem; font-weight: 500; margin-bottom: 10px;">Where are you from?</h3>
+          <p style="color: #888; font-size: 1.1rem;">Voluptatum nobis obcaecati perferendis dolor totam unde dolores quod maxime corporis officia et. Distinctio assumenda minima maiores.</p>
+        </div>
+        <div style="flex: 1 1 400px; min-width: 340px; max-width: 500px;">
+          <h3 style="font-size: 2rem; font-weight: 500; margin-bottom: 10px;">What available is refund period?</h3>
+          <p style="color: #888; font-size: 1.1rem;">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+        </div>
+        <div style="flex: 1 1 400px; min-width: 340px; max-width: 500px;">
+          <h3 style="font-size: 2rem; font-weight: 500; margin-bottom: 10px;">What is your opening time?</h3>
+          <p style="color: #888; font-size: 1.1rem;">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+        </div>
+        <!-- 2nd row of FAQ items from 2nd image -->
+        <div style="flex: 1 1 400px; min-width: 340px; max-width: 500px;">
+          <h3 style="font-size: 2rem; font-weight: 500; margin-bottom: 10px;">Can I accept both Paypal and Stripe?</h3>
+          <p style="color: #888; font-size: 1.1rem;">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+        </div>
+        <div style="flex: 1 1 400px; min-width: 340px; max-width: 500px;">
+          <h3 style="font-size: 2rem; font-weight: 500; margin-bottom: 10px;">Can I accept both Paypal and Stripe?</h3>
+          <p style="color: #888; font-size: 1.1rem;">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+        </div>
+        <div style="flex: 1 1 400px; min-width: 340px; max-width: 500px;">
+          <h3 style="font-size: 2rem; font-weight: 500; margin-bottom: 10px;">What available is refund period?</h3>
+          <p style="color: #888; font-size: 1.1rem;">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+        </div>
+        <div style="flex: 1 1 400px; min-width: 340px; max-width: 500px;">
+          <h3 style="font-size: 2rem; font-weight: 500; margin-bottom: 10px;">What available is refund period?</h3>
+          <p style="color: #888; font-size: 1.1rem;">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+        </div>
+      </div>
+    </section>
+    <section class="contact-services-section" style="margin-top: 60px;">
+      <div class="contact-services-container" style="display: flex; align-items: center; justify-content: center; max-width: 1200px; margin: 0 auto; flex-wrap: wrap; gap: 40px;">
+        <div class="contact-services-image" style="flex: 1 1 400px; min-width: 320px; max-width: 480px; position: relative;">
+          <div class="contact-services-circle-bg"></div>
+          <img src="https://images.pexels.com/photos/3182766/pexels-photo-3182766.jpeg?auto=compress&w=500&h=400&fit=crop" alt="Business Meeting" style="width: 100%; height: auto; border-radius: 8px; object-fit: cover; box-shadow: 0 4px 20px rgba(0,0,0,0.1); position: relative; z-index: 2;">
+        </div>
+                  <div class="contact-services-content" style="flex: 1 1 400px; min-width: 320px; max-width: 520px; display: flex; flex-direction: column; gap: 40px; position: relative; z-index: 3;">
+          <div class="contact-service-item" style="display: flex; align-items: flex-start; gap: 18px;">
+            <span style="color: #ff9000; font-size: 2.2rem;"><i class="fas fa-cog"></i></span>
+            <div style="text-align: left;">
+              <h3 style="margin: 0 0 6px 0; font-size: 1.35rem; font-weight: 500;">Bank Loan Service</h3>
+              <p style="margin: 0 0 8px 0; color: #888; font-size: 1.08rem;">Aap asaani se bank loan hasil kar saktay hain. Sirf kuch documents chahiye aur process bohat simple hai.</p>
+              <a href="#" style="color: #ff9000; font-weight: 500; text-decoration: none; font-size: 1.05rem;">Mazid Maloomat</a>
+            </div>
+          </div>
+          <div class="contact-service-item" style="display: flex; align-items: flex-start; gap: 18px;">
+            <span style="color: #ff9000; font-size: 2.2rem;"><i class="fas fa-print"></i></span>
+            <div style="text-align: left;">
+              <h3 style="margin: 0 0 6px 0; font-size: 1.35rem; font-weight: 500;">Banking Mashwara</h3>
+              <p style="margin: 0 0 8px 0; color: #888; font-size: 1.08rem;">Agar aap ko banking ya investment ka mashwara chahiye, humari team aap ki madad ke liye hamesha tayar hai.</p>
+              <a href="#" style="color: #ff9000; font-weight: 500; text-decoration: none; font-size: 1.05rem;">Mazid Maloomat</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="blog-section" id="blog" style="padding: 64px 0 64px 0;">
+      <h2 style="text-align:center; color: #ff9000; font-size: 2.5rem; margin-bottom: 40px; font-weight: bold;">Our Blog</h2>
+      <div class="blog-container" style="display: flex; justify-content: center; align-items: stretch; gap: 36px; max-width: 1200px; margin: 0 auto; flex-wrap: wrap;">
+        <div class="blog-card" style="border-radius: 12px; overflow: hidden; max-width: 340px; min-width: 220px; flex: 1 1 260px; display: flex; flex-direction: column; align-items: center;">
+          <img src="https://images.pexels.com/photos/3775532/pexels-photo-3775532.jpeg?auto=compress&w=400&h=300&fit=crop" alt="Blog 1" style="width: 100%; height: 180px; object-fit: cover; border-radius: 12px 12px 0 0;">
+          <h3 style="font-size: 1.25rem; font-weight: 600; margin: 18px 0 10px 0; color: #222; text-align: center;">Franchise Start Karne Ka Basic Guide</h3>
+          <div style="color: #bbb; font-size: 1rem; margin-bottom: 8px;">Ham Brook &nbsp; • &nbsp; Jan 18, 2019 &nbsp; • &nbsp; <span style="color: #ff9000;">News</span></div>
+          <p class="mobile-blog-paragraph" style="color: #666; font-size: 1.05rem; line-height: 1.6; margin: 0 18px 18px 18px; text-align: center;">Yahan par aapko franchise start karne ke liye basic cheezen batayi gayi hain. Asaan zuban mein samjhaya gaya hai.</p>
+          <a href="#" style="color: #ff9000; font-weight: 500; text-decoration: none; font-size: 1.05rem; margin-bottom: 18px;">Continue Reading...</a>
+        </div>
+        <div class="blog-card" style="border-radius: 12px; overflow: hidden; max-width: 340px; min-width: 220px; flex: 1 1 260px; display: flex; flex-direction: column; align-items: center;">
+          <img src="https://images.pexels.com/photos/1181696/pexels-photo-1181696.jpeg?auto=compress&w=400&h=300&fit=crop" alt="Blog 2" style="width: 100%; height: 180px; object-fit: cover; border-radius: 12px 12px 0 0;">
+          <h3 style="font-size: 1.25rem; font-weight: 600; margin: 18px 0 10px 0; color: #222; text-align: center;">Credit Card Use Karne Ki Tips</h3>
+          <div style="color: #bbb; font-size: 1rem; margin-bottom: 8px;">James Phelps &nbsp; • &nbsp; Jan 18, 2019 &nbsp; • &nbsp; <span style="color: #ff9000;">News</span></div>
+          <p class="mobile-blog-paragraph" style="color: #666; font-size: 1.05rem; line-height: 1.6; margin: 0 18px 18px 18px; text-align: center;">Credit card ko safe aur smart tarike se use karne ke liye kuch important tips yahan par share ki gayi hain.</p>
+          <a href="#" style="color: #ff9000; font-weight: 500; text-decoration: none; font-size: 1.05rem; margin-bottom: 18px;">Continue Reading...</a>
+        </div>
+        <div class="blog-card" style="border-radius: 12px; overflow: hidden; max-width: 340px; min-width: 220px; flex: 1 1 260px; display: flex; flex-direction: column; align-items: center;">
+          <img src="https://images.pexels.com/photos/210990/pexels-photo-210990.jpeg?auto=compress&w=400&h=300&fit=crop" alt="Blog 3" style="width: 100%; height: 180px; object-fit: cover; border-radius: 12px 12px 0 0;">
+          <h3 style="font-size: 1.25rem; font-weight: 600; margin: 18px 0 10px 0; color: #222; text-align: center;">Business Report Samajhna</h3>
+          <div style="color: #bbb; font-size: 1rem; margin-bottom: 8px;">James Phelps &nbsp; • &nbsp; Jan 18, 2019 &nbsp; • &nbsp; <span style="color: #ff9000;">News</span></div>
+          <p class="mobile-blog-paragraph" style="color: #666; font-size: 1.05rem; line-height: 1.6; margin: 0 18px 18px 18px; text-align: center;">Business reports ko parhne aur samajhne ka asaan tareeqa, taake aap apne business ko behtar samajh saken.</p>
+          <a href="#" style="color: #ff9000; font-weight: 500; text-decoration: none; font-size: 1.05rem; margin-bottom: 18px;">Continue Reading...</a>
+        </div>
+      </div>
+    </section>
+    <section class="contact-section" id="contact" style="background: #f7f8fa; padding: 64px 0 120px 0;">
+      <h2 style="text-align:center; color: #ff9000; font-size: 2.5rem; margin-bottom: 40px; font-weight: bold;">Contact Us</h2>
+      <div class="contact-info-row" style="display: flex; justify-content: center; align-items: flex-start; gap: 80px; max-width: 1200px; margin: 0 auto 40px auto; flex-wrap: wrap;">
+        <div style="flex: 1 1 260px; min-width: 220px; text-align: center;">
+          <div style="font-size: 2.5rem; color: #ff9000; margin-bottom: 12px;"><i class="fas fa-map-marker-alt"></i></div>
+          <div style="color: #888; font-size: 1.1rem;">203 Fake St. Mountain View, San Francisco,<br>California, USA</div>
+        </div>
+        <div style="flex: 1 1 260px; min-width: 220px; text-align: center;">
+          <div style="font-size: 2.5rem; color: #ff9000; margin-bottom: 12px;"><i class="fas fa-phone"></i></div>
+          <div style="color: #ff9000; font-size: 1.1rem;">+1 232 3235 324</div>
+        </div>
+        <div style="flex: 1 1 260px; min-width: 220px; text-align: center;">
+          <div style="font-size: 2.5rem; color: #ff9000; margin-bottom: 12px;"><i class="fas fa-envelope"></i></div>
+          <div style="color: #ff9000; font-size: 1.1rem;">youremail@domain.com</div>
+        </div>
+      </div>
+      <div class="contact-form-wrapper" style="background: #fff; max-width: 800px; width: 100%; margin: 0 auto 64px auto; border-radius: 0; padding: 48px 32px;">
+        <h3 style="font-size: 2rem; font-weight: 500; margin-bottom: 32px; color: #222; text-align: left;">Contact Form</h3>
+        <form style="display: flex; flex-direction: column; gap: 24px;">
+          <div style="display: flex; gap: 24px;">
+            <div style="flex: 1; display: flex; flex-direction: column;">
+              <label for="firstName" style="font-size: 1.1rem; margin-bottom: 6px;">First Name</label>
+              <input type="text" id="firstName" name="firstName" placeholder="First Name" style="padding: 16px; border-radius: 28px; border: 1.5px solid #eee; font-size: 1.1rem;">
+            </div>
+            <div style="flex: 1; display: flex; flex-direction: column;">
+              <label for="lastName" style="font-size: 1.1rem; margin-bottom: 6px;">Last Name</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Last Name" style="padding: 16px; border-radius: 28px; border: 1.5px solid #eee; font-size: 1.1rem;">
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column;">
+            <label for="email" style="font-size: 1.1rem; margin-bottom: 6px;">Email</label>
+            <input type="email" id="email" name="email" placeholder="Email" style="padding: 16px; border-radius: 28px; border: 1.5px solid #eee; font-size: 1.1rem;">
+          </div>
+          <div style="display: flex; flex-direction: column;">
+            <label for="subject" style="font-size: 1.1rem; margin-bottom: 6px;">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Subject" style="padding: 16px; border-radius: 28px; border: 1.5px solid #eee; font-size: 1.1rem;">
+          </div>
+          <div style="display: flex; flex-direction: column;">
+            <label for="message" style="font-size: 1.1rem; margin-bottom: 6px;">Message</label>
+            <textarea id="message" name="message" placeholder="Write your notes or questions here..." rows="5" style="padding: 16px; border-radius: 28px; border: 1.5px solid #eee; font-size: 1.1rem;"></textarea>
+          </div>
+          <button type="submit" style="background: #ff9000; color: #fff; border: none; border-radius: 28px; padding: 16px 38px; font-size: 1.1rem; font-weight: 500; cursor: pointer; margin-top: 8px; width: 240px; align-self: flex-start;">Send Message</button>
+        </form>
+      </div>
+    </section>
+    <footer class="footer-section" style="background: #363d43; color: #fff; padding: 80px 0 50px 0;">
+      <div class="footer-container" style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: flex-start;">
+        <div style="flex: 1 1 220px; min-width: 220px;">
+          <h3 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 18px; color: #fff;">About Us</h3>
+          <p style="color: #cfd2d6; font-size: 1.05rem; line-height: 1.7;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque facere laudantium magnam voluptatum autem. Amet aliquid nesciunt veritatis aliquam.</p>
+        </div>
+        <div style="flex: 1 1 180px; min-width: 180px;">
+          <h3 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 18px; color: #fff;">Quick Links</h3>
+          <ul style="list-style: none; padding: 0; margin: 0;">
+            <li><a href="#" style="color: #fff; text-decoration: underline;">Terms</a></li>
+            <li><a href="#" style="color: #fff; text-decoration: underline;">Policy</a></li>
+            <li><a href="#" style="color: #fff; text-decoration: underline;">About Us</a></li>
+            <li><a href="#" style="color: #fff; text-decoration: underline;">Services</a></li>
+            <li><a href="#" style="color: #fff; text-decoration: underline;">Testimonials</a></li>
+            <li><a href="#" style="color: #fff; text-decoration: underline;">Contact Us</a></li>
+          </ul>
+        </div>
+        <div style="flex: 1 1 180px; min-width: 180px;">
+          <h3 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 18px; color: #fff;">Follow Us</h3>
+          <div style="display: flex; gap: 18px;">
+            <a href="#" style="color: #fff; font-size: 1.3rem;"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" style="color: #fff; font-size: 1.3rem;"><i class="fab fa-twitter"></i></a>
+            <a href="#" style="color: #fff; font-size: 1.3rem;"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="color: #fff; font-size: 1.3rem;"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div style="flex: 1 1 260px; min-width: 220px;">
+          <h3 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 18px; color: #fff;">Subscribe Newsletter</h3>
+          <form style="display: flex; gap: 0; align-items: center;">
+            <input type="email" placeholder="Enter Email" style="padding: 12px 18px; border-radius: 28px 0 0 28px; border: none; outline: none; font-size: 1.05rem; background: #23272b; color: #fff; width: 180px;">
+            <button type="submit" style="background: #fff; color: #363d43; border: none; border-radius: 0 28px 28px 0; padding: 12px 28px; font-size: 1.05rem; font-weight: 500; cursor: pointer;">Send</button>
+          </form>
+        </div>
+      </div>
+      <hr style="border: none; border-top: 1px solid #555; margin: 48px 0 24px 0;">
+      <div style="text-align: center; color: #cfd2d6; font-size: 1.05rem;">Copyright &copy;2025 All rights reserved | This template is made with <span style='color: #ff4d4d;'>&hearts;</span> by <a href="https://colorlib.com" style="color: #fff; text-decoration: underline;">Colorlib</a></div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html> 
